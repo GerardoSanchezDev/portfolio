@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server"
 
+export const dynamic = "force-static"
+
 // Mock project data - replace with your actual database
 const projects = [
   {
